@@ -7,6 +7,10 @@
 > them. Not affiliated with or endorsed by DJI. Do not write to `/system`, `/vendor` or any partition: this code only
 > writes in tinkerglass's run folder.
 
+![The lap widget at the bottom right of the goggles' view](docs/images/in-the-goggles.png)
+
+<sub>A render of the goggles' view over a placeholder background, with a sample race.</sub>
+
 ## What works
 
 | | Command | State |
@@ -18,6 +22,18 @@
 | A sim in 3D (TRYP FPV) | `scripts/tryp-stereo.sh` | **Not usable yet**, see below |
 
 For an analog FPV feed in the goggles, see [goggles3-analog](https://github.com/juliensnz/goggles3-analog).
+
+## The lap widget
+
+| Lap running, with the last lap's delta | Past your best: the bar turns red |
+|---|---|
+| ![Widget during a lap](docs/images/widget-ahead.png) | ![Widget with a red bar](docs/images/widget-behind.png) |
+| **New personal best** | **After the last lap** |
+| ![New personal best card](docs/images/widget-new-pb.png) | ![Race summary card](docs/images/widget-summary.png) |
+
+Goggle Room places the widget and warns when it would sit under DJI's own OSD (the OSD areas are an example layout):
+
+![Goggle Room, Lap widget tab](docs/images/goggle-room-lap-widget.jpg)
 
 ## Requirements
 
