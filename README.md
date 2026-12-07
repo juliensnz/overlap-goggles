@@ -11,6 +11,32 @@
 
 <sub>A render of the goggles' view over a placeholder background, with a sample race.</sub>
 
+## A desktop around you
+
+Put several Mac windows in a ring around you and turn your head to look at them.
+
+![Turning the head from window to window](docs/images/room-head-turn.gif)
+
+- **Focus follows your gaze:** rest your eyes on a window and it gets the keyboard and the pointer, outlined in mint.
+- **Change the room while it runs:** add, remove, reorder and resize windows (960×540 to 1920×1080).
+- **Measured on the goggles:** 56–57 fps shown, 15–18 ms from drawn to shown (median).
+
+The Mac draws the whole view for each head position. The green frame is what the goggles see at one moment (about 39°
+across):
+
+![The whole room, with the goggles' view outlined](docs/images/room-overview.png)
+
+Start it with the Goggle Room app (`scripts/room-app.sh --open`) or from the command line:
+
+```bash
+swift run -c release goggle-osd room --window Safari --window Terminal
+```
+
+The windows are flat and both eyes get the same picture: the depth comes from them staying put as you move. For true
+stereo, see `stereo` below.
+
+<sub>Both images are made by the app's room renderer with demo windows, not captured through the goggles.</sub>
+
 ## What works
 
 | | Command | State |
